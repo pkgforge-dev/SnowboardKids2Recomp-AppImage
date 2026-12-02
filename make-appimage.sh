@@ -7,7 +7,7 @@ export ARCH
 export OUTPATH=./dist
 export ADD_HOOKS="self-updater.hook"
 export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}|latest|*$ARCH.AppImage.zsync"
-export ICON=https://raw.githubusercontent.com/cdlewis/snowboardkids2-recomp/refs/heads/main/icons/512.png
+
 export DESKTOP=https://raw.githubusercontent.com/cdlewis/snowboardkids2-recomp/refs/heads/main/.github/linux/SnowboardKids2Recompiled.desktop
 export STARTUPWMCLASS=SnowboardKids2Recompiled
 export DEPLOY_PIPEWIRE=1
